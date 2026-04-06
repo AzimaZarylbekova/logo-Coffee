@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Меню | Lodge Coffee</title>
+
+  <!-- Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/style.css">
+
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header">
+  <div class="container nav">
+    <h1 class="logo">Lodge Coffee</h1>
+    <nav class="menu">
+      <a href="index.html">Главная</a>
+      <a href="menu.html" class="active">Меню</a>
+      <a href="order.html">Заказ</a>
+      <button id="darkBtn" class="dark-btn">
+        <i class="fa-solid fa-moon"></i>
+      </button>
+      <a href="cart.html" class="cart-btn">
+        <i class="fa-solid fa-cart-shopping"></i>
+        <span id="cartCount">0</span>
+      </a>
+    </nav>
+  </div>
+</header>
+
+<!-- MENU SECTION -->
+<section class="menu-page">
+  <div class="container">
+
+    <h2 class="section-title">Наше меню</h2>
+
+    <!-- Категория кнопкалары -->
+    <div class="menu-categories">
+      <button class="category-btn active" data-filter="all">
+        <i class="fa-solid fa-utensils"></i> Все
+      </button>
+      <button class="category-btn" data-filter="hot-coffee">
+        <i class="fa-solid fa-mug-hot"></i> Горячие кофе
+      </button>
+      <button class="category-btn" data-filter="cold-coffee">
+        <i class="fa-solid fa-snowflake"></i> Холодные кофе
+      </button>
+      <button class="category-btn" data-filter="desserts">
+        <i class="fa-solid fa-cake-candles"></i> Десерты
+      </button>
+       <button class="category-btn" data-filter="tea">
+    <i class="fa-solid fa-leaf"></i> Чай
+  </button>
+    </div>
+
+    <!-- Меню карточкалары -->
+    <div class="menu-grid">
+
+      <!-- Горячие кофе -->
+      <div class="product-card hot-coffee">
+        <img src="images/latte.jpg" alt="Латте">
+        <h3>Латте</h3>
+        <p>Нежный кофе с молоком</p>
+        <div class="price">200 сом</div>
+        <button class="add-btn" data-name="Латте" data-price="200">В корзину</button>
+      </div>
+
+      <div class="product-card hot-coffee">
+        <img src="images/cappuccino.jpg" alt="Капучино">
+        <h3>Капучино</h3>
+        <p>Классический вкус</p>
+        <div class="price">180 сом</div>
+        <button class="add-btn" data-name="Капучино" data-price="180">В корзину</button>
+      </div>
+
+      <div class="product-card hot-coffee">
+        <img src="images/americano.jpg" alt="Американо">
+        <h3>Американо</h3>
+        <p>Крепкий кофе</p>
+        <div class="price">150 сом</div>
+        <button class="add-btn" data-name="Американо" data-price="150">В корзину</button>
+      </div>
+
+      
+      <!-- Холодные кофе -->
+<div class="product-card cold-coffee">
+  <img src="images/iced-coffee.jpg" alt="Холодный кофе">
+  <h3>Холодный кофе</h3>
+  <p>Освежающий напиток</p>
+  <div class="price">220 сом</div>
+  <button class="add-btn" data-name="Холодный кофе" data-price="220">В корзину</button>
+</div>
+
+<!-- Новый: молочный ледяной кофе -->
+<div class="product-card cold-coffee">
+  <img src="images/iced-latte.jpg" alt="Молочный ледяной кофе">
+  <h3>Молочный ледяной кофе</h3>
+  <p>Со льдом и молоком</p>
+  <div class="price">250 сом</div>
+  <button class="add-btn" data-name="Молочный ледяной кофе" data-price="250">В корзину</button>
+</div>
+
+<!-- Новый: чёрный холодный кофе -->
+<div class="product-card cold-coffee">
+  <img src="images/iced-americano.jpg" alt="Чёрный холодный кофе">
+  <h3>Чёрный холодный кофе</h3>
+  <p>Классический холодный американо</p>
+  <div class="price">230 сом</div>
+  <button class="add-btn" data-name="Чёрный холодный кофе" data-price="230">В корзину</button>
+</div>
+
+      <!-- Десерты -->
+      <div class="product-card desserts">
+        <img src="images/cheesecake.jpg" alt="Чизкейк">
+        <h3>Чизкейк</h3>
+        <p>Домашний десерт</p>
+        <div class="price">170 сом</div>
+        <button class="add-btn" data-name="Чизкейк" data-price="170">В корзину</button>
+      </div>
+
+      <!-- Новый: Фисташка-малина пирожное -->
+<div class="product-card desserts">
+  <img src="images/pistachio-raspberry.jpg" alt="Фисташка-малина пирожное">
+  <h3>Фисташка-малина</h3>
+  <p>Нежное пирожное с фисташкой и малиной</p>
+  <div class="price">190 сом</div>
+  <button class="add-btn" data-name="Фисташка-малина" data-price="190">В корзину</button>
+</div>
+
+      <div class="product-card desserts">
+        <img src="images/muffin.jpg" alt="Маффин">
+        <h3>Маффин</h3>
+        <p>Шоколадный</p>
+        <div class="price">120 сом</div>
+        <button class="add-btn" data-name="Маффин" data-price="120">В корзину</button>
+      </div>
+
+      <!-- Зеленый чай -->
+<div class="product-card tea">
+  <img src="images/green-tea.jpg" alt="Зелёный чай">
+  <h3>Зелёный чай</h3>
+  <p>Натуральный зеленый чай</p>
+  <div class="price">100 сом</div>
+  <button class="add-btn" data-name="Зелёный чай" data-price="100">В корзину</button>
+</div>
+
+<!-- Черный чай -->
+<div class="product-card tea">
+  <img src="images/black-tea.jpg" alt="Черный чай">
+  <h3>Черный чай</h3>
+  <p>Классический черный чай</p>
+  <div class="price">100 сом</div>
+  <button class="add-btn" data-name="Черный чай" data-price="100">В корзину</button>
+</div>
+
+<!-- Новый: Ягодный чай -->
+<div class="product-card tea">
+  <img src="images/berry-tea.jpg" alt="Ягодный чай">
+  <h3>Ягодный чай</h3>
+  <p>С натуральными ягодами</p>
+  <div class="price">120 сом</div>
+  <button class="add-btn" data-name="Ягодный чай" data-price="120">В корзину</button>
+</div>
+
+      <!-- <div class="product-card desserts">
+        <img src="images/tea.jpg" alt="Чай">
+        <h3>Чай</h3>
+        <p>Зеленый / Черный</p>
+        <div class="price">100 сом</div>
+        <button class="add-btn" data-name="Чай" data-price="100">В корзину</button>
+      </div> -->
+
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <p>© 2026 Lodge Coffee</p>
+</footer>
+
+<!-- JS -->
+<script src="js/main.js"></script>
+
+</body>
+</html>

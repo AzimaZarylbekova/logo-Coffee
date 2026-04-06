@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Заказ | Lodge Coffee</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header">
+  <h1 class="logo">Lodge Coffee</h1>
+
+  <nav>
+    <a href="index.html">Главная</a>
+    <a href="menu.html">Меню</a>
+    <a href="order.html" class="active">Заказ</a>
+  </nav>
+</header>
+
+
+<section class="order">
+
+  <h2>Оформить заказ</h2>
+
+  <form class="order-form">
+
+    <input type="text" placeholder="Ваше имя" required>
+
+    <input type="tel" placeholder="Телефон" required>
+
+    <input type="text" placeholder="Адрес доставки" required>
+
+    <textarea placeholder="Комментарий"></textarea>
+
+    <button type="submit">Отправить заказ</button>
+
+  </form>
+
+</section>
+
+
+<footer>
+  <p>© 2026 Lodge Coffee</p>
+</footer>
+
+<script>
+  const orderForm = document.querySelector('.order-form');
+
+  orderForm.addEventListener('submit', function(e) {
+    e.preventDefault(); // Форманы жөнөтүүнү токтотот
+
+    const name = orderForm.querySelector('input[placeholder="Ваше имя"]').value;
+
+    // Бул вариант бардык браузерде иштейт:
+    alert("Заказ принят (демо)\nСпасибо, " + name + "!");
+
+    orderForm.reset();
+  });
+</script>
+
+</body>
+
+</html>
